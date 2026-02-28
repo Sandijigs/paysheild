@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+contracts/solidity/lib/
+contracts/stylus/income-oracle/target/
+
+# Build outputs
+contracts/solidity/out/
+contracts/solidity/cache/
+frontend/.next/
+frontend/out/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Foundry
+broadcast/
